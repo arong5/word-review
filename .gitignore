@@ -1,0 +1,17 @@
+# 个人学习记录：不上传
+records/
+
+# 自动备份与实验版本
+*.bak-*
+*.newworld-*
+
+# 发布包与重复的部署副本
+releases/
+deploy-netlify/
+deploy-notebook/
+
+# Python / 系统
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
