@@ -1,12 +1,12 @@
-﻿# 今日单词 · 三步复习
+# 今日单词 · 三步复习
 
 > 把一张英语作业照片，变成三关单词复习；不用账号、不上传词表，记录留在本机。
 
 <sub>Photo → three-stage vocabulary review · local-first · single-file web app</sub>
 
-**作者**：[@your-github](https://github.com/your-github)
+**作者**：[@arong5](https://github.com/arong5)
 
-**在线演示**：https://your-demo.netlify.app（静态版不保存记录） ｜ **产品定义**：[PRODUCT.md](PRODUCT.md) ｜ **形态**：单文件 + 一个 Python 小服务
+**在线演示**：https://arong5.github.io/word-review/?daily=1&list=1（静态版不保存记录） ｜ **产品定义**：[PRODUCT.md](PRODUCT.md) ｜ **形态**：单文件 + 一个 Python 小服务
 
 <p align="center">
   <img src="docs/screenshot-home.png" alt="今日单词首页" width="880">
